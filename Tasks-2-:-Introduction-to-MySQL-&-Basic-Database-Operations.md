@@ -91,3 +91,16 @@ CREATE TABLE users (
 
 
 ## 2. Laravel Database Configuration
+
+### Updating the `.env` File
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=intern_db
+DB_USERNAME=root
+DB_PASSWORD=secret
+```
+**Description:** Configures Laravel to connect to the intern_db MySQL database using the specified credentials.
+**Screenshot:** The `.env `file with updated database credentials (sensitive data like passwords should to be blurred).
