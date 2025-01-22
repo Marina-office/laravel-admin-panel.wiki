@@ -90,4 +90,4 @@ CREATE TABLE users (
 
 
 
-## Laravel Database Configuration
+## 2. Laravel Database Configuration
