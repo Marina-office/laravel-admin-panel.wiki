@@ -50,9 +50,9 @@ CREATE TABLE users (
 ### Inserting Data
 `INSERT INTO users (name, email) VALUES ('John Doe', 'john@example.com');`
 
-**Description: **Adds a new user to the users table.
+**Description:** Adds a new user to the users table.
 
-**Screenshot: **The table content after inserting the data (SELECT * FROM users).
+**Screenshot:** The table content after inserting the data (SELECT * FROM users).
 
 
 
@@ -86,7 +86,12 @@ CREATE TABLE users (
 `DELETE FROM users WHERE email = 'john@example.com';`
 
 **Description:** Deletes the user with the email `john@example.com` from the users table.
+
 **Screenshot:** Table content before and after the delete query.
+
+
+***
+***
 
 
 
@@ -103,4 +108,5 @@ DB_USERNAME=root
 DB_PASSWORD=secret
 ```
 **Description:** Configures Laravel to connect to the intern_db MySQL database using the specified credentials.
+
 **Screenshot:** The `.env `file with updated database credentials (sensitive data like passwords should to be blurred).
