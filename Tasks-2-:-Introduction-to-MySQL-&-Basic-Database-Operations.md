@@ -110,3 +110,44 @@ DB_PASSWORD=secret
 **Description:** Configures Laravel to connect to the intern_db MySQL database using the specified credentials.
 
 **Screenshot:** The `.env `file with updated database credentials (sensitive data like passwords should to be blurred).
+
+
+
+***
+
+### Testing the Connection
+
+`php artisan migrate`
+
+* **Description:** Verifies Laravel's connection to the database by running the default migrations.
+* **Screenshot:** Terminal output showing the success or errors of the migration command.
+
+
+
+***
+***
+
+
+## 3. Introduction to Migrations
+
+### Generating a Migration for the products Table
+
+```php
+public function up()
+{
+    Schema::create('products', function (Blueprint $table) {
+        $table->id();
+        $table->string('name');
+        $table->decimal('price', 8, 2);
+        $table->text('description')->nullable();
+        $table->timestamps();
+    });
+}
+```
+- **Description:** Defines the table products with the following columns:
+  - `id`: Auto-incrementing primary key.
+  - `name`: A string for the product name.
+  - `price`: A decimal value with two decimal places.
+  - `description`: An optional text field for product details.
+  - `timestamps`: created_at and updated_at fields.
+- **Screenshot:** Display the content of the migration file.
