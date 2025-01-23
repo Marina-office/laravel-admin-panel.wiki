@@ -131,5 +131,35 @@ public function destroy(Product $product) {
 ```
 php artisan make:model Product
 php artisan make:controller ProductController
-
 ```
+
+###2. Running migrations:
+
+`php artisan migrate`
+
+### 3. Starting the Laravel application:
+
+`php artisan serve`
+
+***
+
+### Screenshots of CRUD Operations
+> Product List (Index Page)
+> A page displaying all products:
+
+> Product Creation Form (Create Page)
+> A page to create a new product:
+
+> Edit Product Form (Edit Page)
+> A page to edit an existing product:
+
+> Success Messages
+> Messages confirming successful operations such as creation, update, or deletion:
+
+***
+
+## Conclusion
+The use of Eloquent ORM simplifies database interactions by providing an object-oriented interface for working with tables. Resourceful routing eliminates the need for repetitive route definitions, streamlining the implementation of CRUD functionality. Together, these tools enable rapid and maintainable development in Laravel.
+
+
+
