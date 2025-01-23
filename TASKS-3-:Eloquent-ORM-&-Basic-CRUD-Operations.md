@@ -58,7 +58,7 @@ This feature eliminates the need for repetitive route definitions.
 
 ### Examples of Controller Methods
 
-`index()`: Retrieve and display all products
+`index()`: **Retrieve and display all products**
 
 ```php
 public function index() {
@@ -66,7 +66,8 @@ public function index() {
     return view('products.index', compact('products'));
 }
 ```
-`create()` and `store()`: Show a form and save a product
+
+`create()` and `store()`:** Show a form and save a product**
 
 ```php
 public function create() {
@@ -83,7 +84,8 @@ public function store(Request $request) {
     return redirect()->route('products.index')->with('success', 'Product created successfully!');
 }
 ```
-`edit()` and `update()`: Edit and update a product
+
+`edit()` and `update()`: **Edit and update a product**
 
 ```php
 public function edit(Product $product) {
@@ -100,3 +102,8 @@ public function update(Request $request, Product $product) {
     return redirect()->route('products.index')->with('success', 'Product updated successfully!');
 }
 ```
+
+
+`destroy()`: **Delete a product**
+
+
