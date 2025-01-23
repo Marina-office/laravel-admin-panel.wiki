@@ -119,3 +119,17 @@ public function destroy(Product $product) {
 ```
 
 ***
+
+***
+
+
+## 3. Screenshots/CLI Output
+
+### CLI Commands
+
+**1. Generating a model and controller:**
+```
+php artisan make:model Product
+php artisan make:controller ProductController
+
+```
