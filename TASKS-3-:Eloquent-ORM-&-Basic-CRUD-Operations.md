@@ -66,6 +66,21 @@ public function index() {
     return view('products.index', compact('products'));
 }
 ```
+`create()` and `store()`: Show a form and save a product
 
+```php
+public function create() {
+    return view('products.create');
+}
 
+public function store(Request $request) {
+    $request->validate([
+        'name' => 'required',
+        'price' => 'required|numeric',
+        'description' => 'nullable|string',
+    ]);
+    Product::create($request->all());
+    return redirect()->route('products.index')->with('success', 'Product created successfully!');
+}
+```
 
