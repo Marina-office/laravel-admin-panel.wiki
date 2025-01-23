@@ -83,4 +83,20 @@ public function store(Request $request) {
     return redirect()->route('products.index')->with('success', 'Product created successfully!');
 }
 ```
+`edit()` and `update()`: Edit and update a product
 
+```php
+public function edit(Product $product) {
+    return view('products.edit', compact('product'));
+}
+
+public function update(Request $request, Product $product) {
+    $request->validate([
+        'name' => 'required',
+        'price' => 'required|numeric',
+        'description' => 'nullable|string',
+    ]);
+    $product->update($request->all());
+    return redirect()->route('products.index')->with('success', 'Product updated successfully!');
+}
+```
