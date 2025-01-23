@@ -67,6 +67,8 @@ public function index() {
 }
 ```
 
+***
+
 `create()` and `store()`:** Show a form and save a product**
 
 ```php
@@ -84,6 +86,8 @@ public function store(Request $request) {
     return redirect()->route('products.index')->with('success', 'Product created successfully!');
 }
 ```
+
+***
 
 `edit()` and `update()`: **Edit and update a product**
 
@@ -103,7 +107,15 @@ public function update(Request $request, Product $product) {
 }
 ```
 
+***
 
 `destroy()`: **Delete a product**
 
+```php
+public function destroy(Product $product) {
+    $product->delete();
+    return redirect()->route('products.index')->with('success', 'Product deleted successfully!');
+}
+```
 
+***
