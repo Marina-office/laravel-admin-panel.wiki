@@ -54,6 +54,18 @@ The `Route::resource` statement creates the following routes automatically:
 | DELETE      | /products/{id}      | destroy           | Delete a product.                 |
 
 
+This feature eliminates the need for repetitive route definitions.
+
+### Examples of Controller Methods
+
+`index()`: Retrieve and display all products
+
+```php
+public function index() {
+    $products = Product::all();
+    return view('products.index', compact('products'));
+}
+```
 
 
 
