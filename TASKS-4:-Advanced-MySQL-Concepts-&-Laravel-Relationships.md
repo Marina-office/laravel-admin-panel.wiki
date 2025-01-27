@@ -44,6 +44,40 @@ Russian: Скриншот таблицы `categories `в базе данных �
 
 ***
 
+## 2.2 Adding Foreign Key to products Table
+
+- Created a migration:
+
+`php artisan make:migration add_category_id_to_products_table --table=products`
+
+- Added a foreign key in the `up` method:
+
+```php
+Schema::table('products', function (Blueprint $table) {
+    $table->foreignId('category_id')->nullable()->constrained('categories')->onDelete('cascade');
+});
+```
+- Executed the migration:
+
+`php artisan migrate`
+
+### Screenshots:
+
+**3. Migration file add_category_id_to_products_table.**
+
+English: This screenshot shows the migration file that adds the category_id foreign key to the products table.
+
+Russian: Этот скриншот показывает файл миграции, добавляющий внешний ключ category_id в таблицу products.
+
+**4. Database products table with category_id (phpMyAdmin).**
+
+English: Screenshot of the products table with the added category_id column.
+
+Russian: Скриншот таблицы products с добавленным столбцом category_id.
+
+
+
+
 
 
 
