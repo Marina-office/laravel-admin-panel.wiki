@@ -76,9 +76,43 @@ English: Screenshot of the products table with the added category_id column.
 Russian: Скриншот таблицы products с добавленным столбцом category_id.
 
 
+***
+
+***
+## 2.3 Defining Relationships in Models
+- In the `Product.php` model, added the `category` method:
+```php
+public function category()
+{
+    return $this->belongsTo(Category::class);
+}
+```
+- In the `Category.php` model, added the `products` method:
+```php
+public function products()
+{
+    return $this->hasMany(Product::class);
+}
+```
+
+### Screenshots:
+
+**5. Product.php with category method.**
+
+English: This screenshot shows the category method in the Product model, representing the belongsTo relationship.
+
+Russian: Этот скриншот показывает метод category в модели Product, представляющий связь belongsTo.
+
+**Category.php with products method.**
+
+English: This screenshot shows the products method in the Category model, representing the hasMany relationship.
+
+Russian: Этот скриншот показывает метод products в модели Category, представляющий связь hasMany.
 
 
 
 
+
+***
 
 ***
