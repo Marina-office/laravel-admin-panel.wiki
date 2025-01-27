@@ -167,6 +167,29 @@ English: This screenshot shows the create method in the controller, which loads 
 Russian: Этот скриншот показывает метод create в контроллере, который загружает категории для формы.
 
 
+***
+## 2.5 Adding Indexing
+**- Created a migration:**
+`php artisan make:migration add_index_to_category_id_on_products_table --table=products`
+
+**- Added an index to the category_id column:**
+```php
+Schema::table('products', function (Blueprint $table) {
+    $table->index('category_id');
+});
+```
+**- Executed the migration:**
+
+`php artisan migrate`
+
+### Screenshots:
+
+9. Migration file add_index_to_category_id_on_products_table.
+
+English: This screenshot shows the migration file that adds an index to the category_id column in the products table.
+
+Russian: Этот скриншот показывает файл миграции, добавляющий индекс на колонку category_id в таблице products.
+
 
 
 
