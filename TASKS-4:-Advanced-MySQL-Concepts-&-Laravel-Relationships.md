@@ -190,9 +190,17 @@ English: This screenshot shows the migration file that adds an index to the cate
 
 Russian: Этот скриншот показывает файл миграции, добавляющий индекс на колонку category_id в таблице products.
 
+***
+***
 
+## 3. Importance of Relationships
 
+**Relationships in the database:**
 
+- Simplify managing related data (e.g., products tied to categories).
+- Maintain data integrity using foreign keys.
+- Improve query performance through indexing.
+- Enhance code readability with Eloquent methods like `belongsTo` and `hasMany`.
 
 
 ***
