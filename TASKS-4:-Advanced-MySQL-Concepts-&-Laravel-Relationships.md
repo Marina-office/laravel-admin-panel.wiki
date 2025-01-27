@@ -103,11 +103,67 @@ English: This screenshot shows the category method in the Product model, represe
 
 Russian: Этот скриншот показывает метод category в модели Product, представляющий связь belongsTo.
 
-**Category.php with products method.**
+**6. Category.php with products method.**
 
 English: This screenshot shows the products method in the Category model, representing the hasMany relationship.
 
 Russian: Этот скриншот показывает метод products в модели Category, представляющий связь hasMany.
+
+
+***
+
+***
+## 2.4 Updating CRUD Forms
+
+- Added a dropdown for selecting categories in the product creation/edit form:
+
+```php
+<label for="category_id">Category</label>
+<select name="category_id" id="category_id">
+    @foreach($categories as $category)
+        <option value="{{ $category->id }}">{{ $category->name }}</option>
+    @endforeach
+</select>
+```
+- Loaded categories in the controller:
+```php
+public function create()
+{
+    $categories = Category::all();
+    return view('products.create', compact('categories'));
+}
+```
+
+- Ensured category_id is saved during product creation:
+```php
+public function store(Request $request)
+{
+    $validated = $request->validate([
+        'name' => 'required|string|max:255',
+        'category_id' => 'nullable|exists:categories,id',
+    ]);
+
+    Product::create($validated);
+
+    return redirect()->route('products.index');
+}
+```
+
+### Screenshots:
+
+**7. Product creation/edit form with dropdown.**
+
+English: This screenshot shows the product creation/edit form with a dropdown for category selection.
+
+Russian: Этот скриншот показывает форму создания/редактирования продукта с выпадающим списком для выбора категории.
+
+**8. Controller's create method.**
+
+English: This screenshot shows the create method in the controller, which loads categories for the form.
+
+Russian: Этот скриншот показывает метод create в контроллере, который загружает категории для формы.
+
+
 
 
 
