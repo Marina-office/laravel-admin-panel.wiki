@@ -252,6 +252,7 @@ public function profile()
 
 - **In `Profile.php`:**
 
+```php
 public function user()
 {
     return $this->belongsTo(User::class);
