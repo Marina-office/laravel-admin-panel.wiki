@@ -210,3 +210,32 @@ Russian: Этот скриншот показывает файл миграци�
 
 ***
 
+## Eloquent Relationship Examples
+
+### 1. One-to-Many Relationship
+
+- **Example: A `Category` has many `Products`.**
+
+In `Category.php`:
+
+```php
+
+public function products()
+{
+    return $this->hasMany(Product::class);
+}
+```
+- **In `Product.php`:**
+
+```php
+
+public function category()
+{
+    return $this->belongsTo(Category::class);
+}
+```
+
+***
+
+
+
