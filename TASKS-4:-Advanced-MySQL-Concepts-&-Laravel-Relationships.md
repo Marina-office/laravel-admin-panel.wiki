@@ -237,5 +237,26 @@ public function category()
 
 ***
 
+### 2. One-to-One Relationship
 
+> **Example:** A `User` has one `Profile`.
+
+- **In `User.php`:**
+
+```php
+public function profile()
+{
+    return $this->hasOne(Profile::class);
+}
+```
+
+- **In `Profile.php`:**
+
+public function user()
+{
+    return $this->belongsTo(User::class);
+}
+```
+
+***
 
