@@ -100,3 +100,32 @@ File Name: admin_panel_layout.png
 Description (EN): Initial layout of the admin panel with navigation and styling.
 
 Описание (RU): Начальный макет админ-панели с навигацией и стилями.
+
+
+***
+
+***
+
+### 6. Route Protection
+
+- Restricted access to product and category management routes:
+
+```php
+Route::middleware(['auth'])->group(function () {
+    Route::resource('products', ProductController::class);
+    Route::resource('categories', CategoryController::class);
+});
+```
+- Confirmed that unauthorized users are redirected to the login page.
+
+### Screenshot 6:
+
+File Name: access_denied.png
+
+Description (EN): Access denied message for unauthenticated users.
+
+Описание (RU): Сообщение об отказе в доступе для неаутентифицированных пользователей.
+
+
+***
+***
