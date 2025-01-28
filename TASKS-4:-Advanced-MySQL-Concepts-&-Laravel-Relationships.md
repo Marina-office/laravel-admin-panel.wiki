@@ -214,7 +214,7 @@ Russian: Этот скриншот показывает файл миграци�
 
 ### 1. One-to-Many Relationship
 
-> **Example: A `Category` has many `Products`.**
+> **Example:** A `Category` has many `Products`.
 
 - **In `Category.php`:**
 
