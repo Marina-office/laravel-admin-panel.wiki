@@ -261,3 +261,64 @@ public function user()
 
 ***
 
+### 3. Many-to-Many Relationship
+
+> **Example:** `Post `can have many `Tags`, and `Tag `can belong to many `Posts`.
+
+- **In `Post.php`:**
+
+```php
+
+public function tags()
+{
+    return $this->belongsToMany(Tag::class);
+}
+```
+- **In `Tag.php`:**
+
+```php
+public function posts()
+{
+    return $this->belongsToMany(Post::class);
+}
+```
+
+***
+
+### 4. Polymorphic Relationships
+
+>** Example:** A `Photo `can belong to a `Post `or a `User`.
+
+- **In `Photo.php`:**
+
+```php
+public function imageable()
+{
+    return $this->morphTo();
+}
+```
+
+- **In `Post.php`:**
+
+```php
+public function photos()
+{
+    return $this->morphMany(Photo::class, 'imageable');
+}
+```
+
+- **In `User.php`:**
+
+```php
+public function photos()
+{
+    return $this->morphMany(Photo::class, 'imageable');
+}
+```
+
+***
+
+
+
+
+
