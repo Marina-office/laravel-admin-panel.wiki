@@ -19,7 +19,9 @@ php artisan breeze:install
 
 ### Screenshot 1:
 File Name: breeze_installation.png
+
 Description (EN): Successful installation of Laravel Breeze.
+
 Описание (RU): Успешная установка Laravel Breeze.
 
 ***
@@ -36,6 +38,65 @@ Description (EN): Successful installation of Laravel Breeze.
 ### Screenshot 2:
 
 File Name: vite_compilation.png
+
 Description (EN): Successful Vite compilation of frontend assets.
+
 Описание (RU): Успешная компиляция фронтенд-ресурсов через Vite.
 
+
+***
+***
+### 3. Database Migration for Authentication
+
+- Ran migrations to create necessary tables (users, password_resets, etc.):
+
+`php artisan migrate`
+
+- Verified tables are created without errors.
+
+### Screenshot 3:
+
+File Name: migration_status.png
+
+Description (EN): Migration status showing successful creation of authentication tables.
+
+Описание (RU): Статус миграций с успешным созданием таблиц аутентификации.
+
+
+***
+
+***
+
+### 4. Testing Authentication
+- Launched the Laravel server:
+
+`php artisan serve`
+
+- Tested registration and login functionality at http://127.0.0.1:8000.
+
+- Verified user is redirected to `/dashboard` upon login.
+
+### Screenshot 4:
+
+File Name: auth_login_page.png
+
+Description (EN): Login page displayed correctly for user authentication.
+
+Описание (RU): Страница входа отображается корректно для аутентификации пользователя.
+
+***
+
+***
+
+### 5. Implementing Admin Panel Layout
+
+- Created `resources/views/layouts/admin.blade.php` for the admin panel layout.
+- Added navigation and styled it using Tailwind CSS.
+
+### Screenshot 5:
+
+File Name: admin_panel_layout.png
+
+Description (EN): Initial layout of the admin panel with navigation and styling.
+
+Описание (RU): Начальный макет админ-панели с навигацией и стилями.
