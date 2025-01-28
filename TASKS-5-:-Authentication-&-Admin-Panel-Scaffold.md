@@ -129,3 +129,28 @@ Description (EN): Access denied message for unauthenticated users.
 
 ***
 ***
+
+### 7. GitHub Commit
+
+- Committed changes to GitHub repository:
+
+`git add .`
+
+`git commit -m "Added authentication and admin panel layout"`
+
+`git push origin main`
+
+- Verified changes are available in the repository.
+
+### Screenshot 7:
+
+File Name: github_commit.png
+
+Description (EN): Successful commit and push to GitHub repository.
+
+Описание (RU): Успешный коммит и отправка изменений в репозиторий GitHub.
+
+
+***
+
+***
