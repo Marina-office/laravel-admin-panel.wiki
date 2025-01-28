@@ -318,7 +318,7 @@ public function photos()
 
 ***
 
-
+By following these steps and examples, any type of relationship in Laravel can be set up effectively, ensuring efficient and maintainable code.
 
 
 
